@@ -57,17 +57,27 @@
 
 ---
 
-### 🏆 Activities & Hackathons
+### 🏆 Awards & Hackathons
+
+#### 🏅 KU AI Pioneers: Forward Challenge — Honorable Mention
+> Awarded **Honorable Mention** at the **KU AI Pioneers: Forward Challenge** (Kasetsart University, Bangkhen Campus) for our AI project, **NewGenNewMe**.
+
+<div align="center">
+  <img width="75%" alt="KU AI Pioneers Forward Challenge Award" src="<img width="1540" height="1064" alt="S__27123720" src="https://github.com/user-attachments/assets/6fd83c75-2055-407c-821d-1e683c8e5b55" />" />
+  <p><i>📸 Receiving the Honorable Mention award for the "NewGenNewMe" project at Kasetsart University, Bangkhen Campus</i></p>
+</div>
+
+<br/>
 
 #### 🚀 Developer Student Camp 2026 (DSC2026KUSRC)
-> เข้าร่วมการอบรมและแข่งขัน Hackathon **Developer Student Camp 2026** ณ คณะวิทยาศาสตร์ ศรีราชา มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา (25–26 กรกฎาคม 2026)
+> Participated in the **Developer Student Camp 2026** workshop and hackathon at the Faculty of Science at Sriracha, Kasetsart University, Sriracha Campus (July 25–26, 2026).
 
 <div align="center">
   <img width="75%" alt="DSC2026KUSRC Hackathon Activity" src="https://github.com/user-attachments/assets/146d2738-adbe-48e1-840a-5912965c30c7" />
-  <p><i>📸 บรรยากาศการอบรมและระดมไอเดียร่วมกับทีมระหว่างการแข่งขัน Hackathon (DSC2026KUSRC)</i></p>
+  <p><i>📸 Workshop and team brainstorming session during the DSC2026KUSRC Hackathon</i></p>
 </div>
 
-- 💡 **สิ่งที่ได้เรียนรู้:** อบรมเทคโนโลยีและพัฒนาทักษะการเขียนโปรแกรม, ระดมไอเดียแก้โจทย์ Hackathon และทำงานร่วมกับทีมเพื่อสร้างต้นแบบโปรเจกต์
+- 💡 **Key Takeaways:** Hands-on software development training, rapid prototyping under hackathon constraints, and collaborative team problem-solving.
 
 ---
 
@@ -82,3 +92,4 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 </div>
+
