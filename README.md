@@ -63,7 +63,7 @@
 > Awarded **Honorable Mention** at the **KU AI Pioneers: Forward Challenge** (Kasetsart University, Bangkhen Campus) for our AI project, **NewGenNewMe**.
 
 <div align="center">
-  <img width="75%" alt="KU AI Pioneers Forward Challenge Award" src="<img width="1540" height="1064" alt="S__27123720" src="https://github.com/user-attachments/assets/6fd83c75-2055-407c-821d-1e683c8e5b55" />" />
+  <img width="75%" alt="KU AI Pioneers Forward Challenge Award" src="https://github.com/user-attachments/assets/1bae93c7-b062-4426-a76c-d095094694ad" />
   <p><i>📸 Receiving the Honorable Mention award for the "NewGenNewMe" project at Kasetsart University, Bangkhen Campus</i></p>
 </div>
 
@@ -92,4 +92,3 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 </div>
-
